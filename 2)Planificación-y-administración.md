@@ -11,8 +11,8 @@
 ### e) Asignación de tareas a cada miembro:
 
 1. David Quesada:\
-*Insertar tema
-Clases:
+*Insertar tema\
+Clases:\
     * Insertar clases\
 Objetivo General:\
     * Insertar Objetivo
@@ -21,23 +21,23 @@ Objetivo General:\
 
 2. Jonathan Gonzalez:\
 Manejo de listas enlazadas, tanto desordenadas y ordenadas. Deserializacion de XML del Cliente
-Clases:
+Clases:\
     * Insertar clases\
 Objetivo General:\
     * Recibir una lista enlazada de parte del servidor y descomponerla para ser utilizada en pantalla
 
 
 3. José Adrián Trejos:\
-*Insertar tema
-    Clases:
+*Insertar tema\
+    Clases:\
      * Insertar clases\
 Objetivo General:\
     * Insertar Objetivo
 
 
 4. Viviana Villalobos Valverde:\
-*Insertar tema
-    Clases:
+*Insertar tema\
+    Clases:\
      * Insertar clases\
 Objetivo General:\
     * Insertar Objetivo
