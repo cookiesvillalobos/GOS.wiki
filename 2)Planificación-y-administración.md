@@ -13,7 +13,7 @@
 1. David Quesada:\
 *Insertar tema
 Clases:
-    * Insertar clases
+    * Insertar clases\
 Objetivo General:\
     * Insertar Objetivo
 
@@ -22,7 +22,7 @@ Objetivo General:\
 2. Jonathan Gonzalez:\
 Manejo de listas enlazadas, tanto desordenadas y ordenadas. Deserializacion de XML del Cliente
 Clases:
-    * Insertar clases
+    * Insertar clases\
 Objetivo General:\
     * Recibir una lista enlazada de parte del servidor y descomponerla para ser utilizada en pantalla
 
@@ -30,7 +30,7 @@ Objetivo General:\
 3. José Adrián Trejos:\
 *Insertar tema
     Clases:
-     * Insertar clases
+     * Insertar clases\
 Objetivo General:\
     * Insertar Objetivo
 
@@ -38,6 +38,6 @@ Objetivo General:\
 4. Viviana Villalobos Valverde:\
 *Insertar tema
     Clases:
-     * Insertar clases
+     * Insertar clases\
 Objetivo General:\
     * Insertar Objetivo
