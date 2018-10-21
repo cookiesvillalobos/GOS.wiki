@@ -20,11 +20,11 @@ Objetivo General:\
 
 
 2. Jonathan Gonzalez:\
-*Insertar tema
+Manejo de listas enlazadas, tanto desordenadas y ordenadas. Deserializacion de XML del Cliente
 Clases:
     * Insertar clases
 Objetivo General:\
-    * Insertar Objetivo
+    * Recibir una lista enlazada de parte del servidor y descomponerla para ser utilizada en pantalla
 
 
 3. José Adrián Trejos:\
