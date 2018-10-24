@@ -23,6 +23,7 @@ Objetivo General:\
 Manejo de listas enlazadas, tanto desordenadas y ordenadas. Deserializacion de XML del Cliente
 Clases:\
     * Insertar clases
+
 Objetivo General:\
     * Recibir una lista enlazada de parte del servidor y descomponerla para ser utilizada en pantalla
     * Realizar el logback del lado del cliente
