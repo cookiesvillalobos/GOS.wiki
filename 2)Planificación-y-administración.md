@@ -20,7 +20,7 @@ Objetivo General:\
 
 
 2. Jonathan Gonzalez:\
-Manejo de listas enlazadas, tanto desordenadas y ordenadas. Deserializacion de XML del Cliente
+Manejo de listas enlazadas, tanto desordenadas y ordenadas. Deserializacion de JSON del Cliente
 Clases:\
     * Insertar clases
 
