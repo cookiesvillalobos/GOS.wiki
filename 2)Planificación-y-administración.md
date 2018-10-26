@@ -3,7 +3,7 @@
 ### a) Lista de features e historias de usuario:
 [Historias de Usuario](https://drive.google.com/open?id=1Va2SWrzJSig6rse0yFI-GgFMQKiWQzArdxlbgybkGNU)
 ### b) Distribución de historias de usuario por criticalidad:
-[Historias de Usuario por Criticalidad](https://drive.google.com/open?id=1AfnGeFYNIO3OML-f7MGLz5vsrNo3uCIL)
+[Historias de Usuario por Criticalidad](https://drive.google.com/open?id=1e8usEjUJtDXt7JrUxYYw1wvjBsHbWAl8wH1PM_BTw0I)
 ### c) Plan de iteraciones que agrupan cada bloque de historias de usuario (Desarrollo incremental):
 *Insertar aca
 ### d) Descomposición de cada user story en tareas:
