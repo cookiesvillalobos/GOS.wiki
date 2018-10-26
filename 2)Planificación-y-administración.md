@@ -10,41 +10,50 @@
 *Insertar aca
 ### e) Asignación de tareas a cada miembro:
 
-1. David Quesada:\
-*Insertar tema\
-Clases:\
-    * Insertar clases\
-Objetivo General:\
-    * Insertar Objetivo
+1. David Quesada:
+     - Parte de la realización de funciones para envío y correspondencia de datos entre servidor y cliente/interfaz gráfica.
+     - Parte de elaboración de lógica y diseño del intefaz gráfico.
+  - Clases:
+     - Insertar clases.
+  - Objetivos Generales:
+     - Implementar algunas de las funciones necesarias para comunicar el servidor con la interfaz gráfica y viceversa.
+     - Diseñar y desarrollar parte de la interfaz gráfica, así como la lógica.
+
+2. Jonathan Gonzalez:
+     - Manejo de listas enlazadas, tanto desordenadas y ordenadas. Deserializacion de JSON del Cliente
+  - Clases:
+     - Insertar clases
+  - Objetivo General:
+     - Recibir una lista enlazada de parte del servidor y descomponerla para ser utilizada en pantalla
+     - Realizar el logback del lado del cliente
+
+3. José Adrián Trejos:
+     - Insertar tema
+  - Clases:
+     - Server
+     - RandomAgeGenerator
+     - RandomNamegenerator
+     - ArbolBinario
+     - NodoAB
+     - List
+     - Nodo
+     - ArbolAVL
+     - NodoAVL
+     - Dragon
+     - RestAplication
+     - ListaResourses
+
+  - Objetivo General:
+     - Crear la lógica del servidor para que este sea capaz de crear una lista con dragones, además de poder recivir una lista y ordenarla en la forma que se le pida. Este servidor se crea por medio de un restApi de Liberty
 
 
-
-2. Jonathan Gonzalez:\
-Manejo de listas enlazadas, tanto desordenadas y ordenadas. Deserializacion de JSON del Cliente
-Clases:\
-    * Insertar clases
-
-Objetivo General:\
-    * Recibir una lista enlazada de parte del servidor y descomponerla para ser utilizada en pantalla\
-    * Realizar el logback del lado del cliente
-
-
-3. José Adrián Trejos:\
-*Insertar tema\
-    Clases:\
-     * Server - RandomAgeGenerator - RandomNamegenerator - ArbolBinario - NodoAB - List- Nodo
-       ArbolAVL - NodoAVL - Dragon - RestAplication - ListaResourses
-
-Objetivo General:\
-    * Crear la lógica del servidor para que este sea capaz de crear una lista con dragones, además de poder recivir una lista y ordenarla en la forma que se le pida. Este servidor se crea por medio de un restApi de Liberty
-
-
-4. Viviana Villalobos Valverde:\
-Manejo de toda la interfaz gráfica, así como la lógica de los personajes y sus habilidades
-    Clases:\
-     * Main - Sprite
-Objetivos Generales:\
-    * Crear la interfaz de usuario.
-    * Crear a todos los personajes.
-    * Manejar todos los movimientos del jugador y cada dragón (cuando disparar, cuando está muerto, movimiento a atacar).
-    * Mostrar en pantalla toda la información correspondiente a cada uno de los dragones de la oleada.
+4. Viviana Villalobos Valverde:
+     - Manejo de toda la interfaz gráfica, así como la lógica de los personajes y sus habilidades
+  - Clases:
+     - Main
+     - Sprite
+  - Objetivos Generales:
+     - Crear la interfaz de usuario.
+     - Crear a todos los personajes.
+     - Manejar todos los movimientos del jugador y cada dragón (cuando disparar, cuando está muerto, movimiento a atacar).
+     - Mostrar en pantalla toda la información correspondiente a cada uno de los dragones de la oleada.
