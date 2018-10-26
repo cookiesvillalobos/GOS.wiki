@@ -1,7 +1,7 @@
 # Planificación y administración
 
 ### a) Lista de features e historias de usuario:
-*Insertar aca
+[Historias de Usuario](https://drive.google.com/open?id=1Va2SWrzJSig6rse0yFI-GgFMQKiWQzArdxlbgybkGNU)
 ### b) Distribución de historias de usuario por criticalidad:
 [Historias de Usuario por Criticalidad](https://drive.google.com/open?id=1AfnGeFYNIO3OML-f7MGLz5vsrNo3uCIL)
 ### c) Plan de iteraciones que agrupan cada bloque de historias de usuario (Desarrollo incremental):
