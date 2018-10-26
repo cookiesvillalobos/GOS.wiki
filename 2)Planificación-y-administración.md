@@ -32,9 +32,11 @@ Objetivo General:\
 3. José Adrián Trejos:\
 *Insertar tema\
     Clases:\
-     * Insertar clases\
+     * Server - RandomAgeGenerator - RandomNamegenerator - ArbolBinario - NodoAB - List- Nodo
+       ArbolAVL - NodoAVL - Dragon - RestAplication - ListaResourses
+
 Objetivo General:\
-    * Insertar Objetivo
+    * Crear la lógica del servidor para que este sea capaz de crear una lista con dragones, además de poder recivir una lista y ordenarla en la forma que se le pida. Este servidor se crea por medio de un restApi de Liberty
 
 
 4. Viviana Villalobos Valverde:\
