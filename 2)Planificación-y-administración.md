@@ -40,8 +40,11 @@ Objetivo General:\
 
 
 4. Viviana Villalobos Valverde:\
-*Insertar tema\
+Manejo de toda la interfaz gráfica, así como la lógica de los personajes y sus habilidades
     Clases:\
-     * Insertar clases\
-Objetivo General:\
-    * Insertar Objetivo
+     * Main - Sprite
+Objetivos Generales:\
+    * Crear la interfaz de usuario.
+    * Crear a todos los personajes.
+    * Manejar todos los movimientos del jugador y cada dragón (cuando disparar, cuando está muerto, movimiento a atacar).
+    * Mostrar en pantalla toda la información correspondiente a cada uno de los dragones de la oleada.
