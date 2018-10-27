@@ -14,7 +14,7 @@
      - Parte de la realización de funciones para envío y correspondencia de datos entre servidor y cliente/interfaz gráfica.
      - Parte de elaboración de lógica y diseño del intefaz gráfico.
   - Clases:
-     - Insertar clases.
+     - DataExchange
   - Objetivos Generales:
      - Implementar algunas de las funciones necesarias para comunicar el servidor con la interfaz gráfica y viceversa.
      - Diseñar y desarrollar parte de la interfaz gráfica, así como la lógica.
@@ -45,7 +45,6 @@
 
   - Objetivo General:
      - Crear la lógica del servidor para que este sea capaz de crear una lista con dragones, además de poder recivir una lista y ordenarla en la forma que se le pida. Este servidor se crea por medio de un restApi de Liberty
-
 
 4. Viviana Villalobos Valverde:
      - Manejo de toda la interfaz gráfica, así como la lógica de los personajes y sus habilidades
