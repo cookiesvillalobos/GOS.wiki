@@ -7,7 +7,7 @@
 ### c) Plan de iteraciones que agrupan cada bloque de historias de usuario (Desarrollo incremental):
 [Plan de Iteraciones de Historias de Usuario](https://drive.google.com/file/d/1f4udSONM3HgXgjaAXpaSG8jXXY-OkMJm/view?usp=sharing)
 ### d) Descomposición de cada user story en tareas:
-*Insertar aca
+[Historias de Usuario](https://drive.google.com/open?id=1Va2SWrzJSig6rse0yFI-GgFMQKiWQzArdxlbgybkGNU)
 ### e) Asignación de tareas a cada miembro:
 
 1. David Quesada:
