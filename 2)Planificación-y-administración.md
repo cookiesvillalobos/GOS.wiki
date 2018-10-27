@@ -28,7 +28,7 @@
      - Realizar el logback del lado del cliente
 
 3. José Adrián Trejos:
-     - Insertar tema
+     - Lógica del servidor, incluye creacion de lista de Dragones según ronda, algoritmos de ordenamiento y el servidor en liberty
   - Clases:
      - Server
      - RandomAgeGenerator
