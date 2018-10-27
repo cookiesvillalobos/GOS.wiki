@@ -2,7 +2,6 @@
 
 ### a) Lista de features e historias de usuario:
 [Historias de Usuario](https://drive.google.com/open?id=1Va2SWrzJSig6rse0yFI-GgFMQKiWQzArdxlbgybkGNU)
-https://github.com/cookiesvillalobos/GOS/blob/master/Casos%20de%20usos/CUC-00.PNG
 ### b) Distribución de historias de usuario por criticalidad:
 [Historias de Usuario por Criticalidad](https://drive.google.com/file/d/1CBF5W3WP-imjwQEWzTwSU03P7hkVH6uq/view?usp=sharing)
 ### c) Plan de iteraciones que agrupan cada bloque de historias de usuario (Desarrollo incremental):
