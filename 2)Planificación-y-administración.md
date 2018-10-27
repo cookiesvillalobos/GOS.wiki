@@ -22,7 +22,8 @@
 2. Jonathan Gonzalez:
      - Manejo de listas enlazadas, tanto desordenadas y ordenadas. Deserializacion de JSON del Cliente
   - Clases:
-     - Insertar clases
+     - ListSerializer
+     - Rearranger
   - Objetivo General:
      - Recibir una lista enlazada de parte del servidor y descomponerla para ser utilizada en pantalla
      - Realizar el logback del lado del cliente
