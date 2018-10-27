@@ -1,1 +1,1 @@
-**POR REALIZAR**
+[Diagrama De Clases](https://drive.google.com/file/d/1QHo0stkLVjDHo-1ZjMbEW2_YRwsAhXAK/view?usp=sharing)
